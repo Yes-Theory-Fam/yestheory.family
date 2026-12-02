@@ -5,7 +5,7 @@ import {createServerLogger} from '../../services/logging/log';
 const logger = createServerLogger('discord', 'index');
 
 const client = new Client({
-  intents: [IntentsBitField.Flags.Guilds, IntentsBitField.Flags.GuildMembers],
+  intents: [IntentsBitField.Flags.Guilds],
 });
 
 interface DiscordValues {
